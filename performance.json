@@ -2,7 +2,7 @@
   "strategy": "Meridian",
   "inception_date": "2026-04-01",
   "weight_factor": 0.6,
-  "last_updated": "2026-11-30T21:30:01.751084+00:00",
+  "last_updated": "2026-12-01T21:30:01.987299+00:00",
   "snapshots": [
     {
       "date": "2026-04-01",
@@ -1466,6 +1466,12 @@
       "date": "2026-11-30",
       "daily_pct": 0.2103,
       "cumulative_pct": -574.3206,
+      "weighted": true
+    },
+    {
+      "date": "2026-12-01",
+      "daily_pct": -0.7386,
+      "cumulative_pct": -575.0592,
       "weighted": true
     }
   ]
